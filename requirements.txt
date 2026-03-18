@@ -1,3 +1,14 @@
-streamlit>=1.30.0
-pandas>=2.0.0
-numpy>=1.24.0
+# 核心必装依赖（缺一不可）
+streamlit>=1.35.0
+langchain-openai>=0.1.10
+langchain-core>=0.1.20
+openai>=1.30.0
+Pillow>=10.0.0
+
+# 可选依赖（如果用到嵌入功能则保留，否则删除）
+langchain-community>=0.0.30
+dashscope>=1.14.0
+
+# 基础工具库（代码中用到的辅助库）
+python-dotenv>=1.0.0  # 可选：用来管理API Key（更安全）
+base64io>=1.0.0       # 可选：base64编码辅助（代码中用到base64）
